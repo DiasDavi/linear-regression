@@ -1,0 +1,10 @@
+# Executables
+*.exe
+*.out
+*.test
+
+# IDLE
+.vscode/
+
+# Enviroment
+.env
